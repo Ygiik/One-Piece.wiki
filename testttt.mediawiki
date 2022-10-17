@@ -1,25 +1,49 @@
 ==SAGA EAST BLUE ép 1 - 61 : ==                              
 
 ====Arc Romance Dawn : ==== 
-:explication                            
+: explication                            
 
 ====Arc village d'Orange : ==== 
-:explication                    
+: explication                    
 
 ====Arc village de sirop : ==== 
-:explication                     
+: explication                     
 
 ====Arc Baratie : ==== 
-:explication                              
+: explication                              
 
 ====Arc Arlong Park : ====  
-:explication                                                      
+: explication                                                      
 
 ====Arc Les Aventures de Baggy : ==== 
 :explication                 
 
 ====Arc Loguetown : ==== 
 :explication
+
+
+
+==SAGA ALABASTA ép 62 - 135 : ==
+: explication        
+
+====Arc Reverse Moutain : ====
+: explication 
+
+====Arc Whisky : ====
+: explication 
+
+====Arc Kobby et Hermep : ====
+: explication 
+
+====Arc Little Garden : ====
+: explication 
+
+====Arc ile de Drum : ====
+: explication                               
+
+====Arc Alabasta : ====
+: explication 
+
 
 
 

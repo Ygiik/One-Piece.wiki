@@ -1,12 +1,12 @@
-==SAGA EAST BLUE ép 1 - 61 : ==                              
+==SAGA EAST BLUE : ==                              
 
 ====Arc Romance Dawn : ==== 
 : explication                            
 
-====Arc village d'Orange : ==== 
+====Arc Village d'Orange : ==== 
 : explication                    
 
-====Arc village de sirop : ==== 
+====Arc Village de Sirop : ==== 
 : explication                     
 
 ====Arc Baratie : ==== 
@@ -38,12 +38,38 @@
 ====Arc Little Garden : ====
 : explication 
 
-====Arc ile de Drum : ====
+====Arc Ile de Drum : ====
 : explication                               
 
 ====Arc Alabasta : ====
 : explication 
 
+
+
+==SAGA ILE CELESTE : ==
+
+====Arc Jaya : ====
+: explication
+
+==== Arc Skypiea : ====
+: explication 
+
+
+== SAGA WATER SEVEN : ==
+
+==== Arc Long Ring Long Land : ====
+: explication
+
+==== Arc Le Retour de Foxy : ====
+: explication
+
+==== Arc Water Seven : ====
+: explication
+
+==== Arc Enies Lobby : ====
+: explication
+
+==== 
 
 
 

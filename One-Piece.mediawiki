@@ -127,13 +127,13 @@ Cette page va lister toutes les sagas et les arcs contenu dans l'animé sans com
 == SAGA ILE TOUGATO (747-889) : ==
 
 ==== Arc Zo : ====
-: explication
+: Zo est la troisième île visitée par l’équipage de Chapeau de Paille dans le Nouveau Monde. Cette "île" se situe sur le dos d'un éléphant géant qui existe depuis, au minimum, 1000 ans. L'île a été attaquée quelques jours plus tôt par Jack, une des calamités de l'empereur Kaido, mais les Minks, habitants de l'île, ont pu être sauvés quand Sanji et les autres sont arrivés.
 
 ==== Arc Ile Tougato : ====
-: explication
+: Luffy, accompagné de Nami, Chopper et Brook, ainsi que des minks Pekoms, Pedro et Carrot, se rendent dans l'archipel Totto Land, contrôlé par l'un des Quatre Empereurs, Big Mom, afin de récupérer Sanji.
 
 ==== Arc Rêverie : ====
-: explication
+: Les rois du monde entier se rendent à la Rêverie pour mettre en place des mesures.
 
 <br/>
 <br/>
@@ -141,5 +141,5 @@ Cette page va lister toutes les sagas et les arcs contenu dans l'animé sans com
 == SAGA DES WA (890-en cours) : ==
 
 ==== Arc Pays des Wa : ====
-: explication
+: L'alliance formée par Luffy, Kidd, Law, les samouraïs , les ninjas et les minks met en marche son plan afin de libérer le pays des Wa du contrôle de Kaido.
 
